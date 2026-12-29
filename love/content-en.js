@@ -2,8 +2,8 @@
    ПЯТЬ ЯЗЫКОВ ЛЮБВИ · Genesis Solar Life
    content-en.js — весь английский текст теста (добавлен 22.11.2026).
    Порядок вопросов и значения k — точно как в content-ru.js.
-   Названия языков — как у Гэри Чепмена в оригинале (Words of Affirmation,
-   Quality Time, Gifts, Acts of Service, Physical Touch); формулировки
+   Названия языков — как у Гэри Чепмена в оригинале (Words of affirmation,
+   Quality time, Receiving gifts, Acts of service, Physical touch); формулировки
    вопросов и рекомендаций — оригинальные, перевод с content-ru.js.
    ============================================================================ */
 
@@ -134,7 +134,7 @@ shapes: {
    ============================================================ */
 langs: {
   1: {
-    name: 'Words of Affirmation',
+    name: 'Words of affirmation',
     tagline: 'Recognition, praise, things said out loud',
     desc: 'You hear love. What is done silently weighs less for you than what is spoken: until the words are said, it is hard for you to believe you are valued. The flip side — a harsh phrase wounds you deeper and stays longer than the person who said it can imagine.',
     critical: 'You need to hear it. Not to guess from actions, not to work it out from attitude — to hear it in words. What is left unsaid does not exist for you: if a person values you but stays silent, you will feel unneeded beside them for years.',
@@ -152,7 +152,7 @@ langs: {
     ],
     self: [
       'Ask directly: “it matters to me to hear it in words”. Most people simply do not guess',
-      'Do not mistake silence for indifference: for a person whose language is Acts of Service, care looks like washed dishes',
+      'Do not mistake silence for indifference: for a person whose language is “Acts of service”, care looks like washed dishes',
       'Write down the warm words said to you — you will have something to return to on a bad day'
     ],
     phrase: 'I really need to hear in words that you value me. It is not an empty formality — without it I stop feeling needed. Tell me more often, even if it seems obvious to you.',
@@ -160,7 +160,7 @@ langs: {
   },
 
   2: {
-    name: 'Quality Time',
+    name: 'Quality time',
     tagline: 'Undivided attention, time together',
     desc: 'You need not presence but engagement. A person can be in the same room with you and still be absent — you feel it instantly. A real gift for you is not a thing but an evening in which nobody rushes you and nothing distracts.',
     critical: 'You need engagement, not presence. A person can live in the same flat with you and be a thousand miles away — you feel it instantly and experience it as rejection.',
@@ -186,7 +186,7 @@ langs: {
   },
 
   3: {
-    name: 'Gifts',
+    name: 'Receiving gifts',
     tagline: 'Tokens of attention as proof someone thought of you',
     desc: 'It is not about price or things. A gift for you is material proof that someone thought of you when you were not around. Chapman also counts “the gift of self” here: when a person drops everything and is beside you in a hard moment. You remember who gave you what, and you notice just as sharply when a date is forgotten.',
     critical: 'It is not about things or money. A gift for you is proof that someone thought of you when you were not around. A forgotten date reads as “I am not on their mind”.',
@@ -212,7 +212,7 @@ langs: {
   },
 
   4: {
-    name: 'Acts of Service',
+    name: 'Acts of service',
     tagline: 'A deed done as a form of care',
     desc: 'You believe deeds, not intentions. A task taken off your shoulders tells you more about love than the most beautiful compliment. And the other way round: a broken promise is not forgetfulness to you, but a measure of how important you are.',
     critical: 'You believe deeds. Words are an intention for you, a deed is proof. You read a broken promise not as forgetfulness but as the answer to “how important am I”.',
@@ -238,7 +238,7 @@ langs: {
   },
 
   5: {
-    name: 'Physical Touch',
+    name: 'Physical touch',
     tagline: 'Physical closeness and contact',
     desc: 'Your body understands before your head. A hug calms you faster than any conversation, and physical distance reads as cooling, even if everything is fine in words. You do not need special occasions — what matters is how regular the touch is, not how significant.',
     critical: 'Your body understands before your head. Physical distance reads as cooling, even if everything is fine in words. A long absence of touch feels to you like losing the connection.',

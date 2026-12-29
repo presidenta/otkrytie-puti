@@ -109,11 +109,11 @@ shapes: {
 },
 
 langs: {
-  1: { name: 'Words of Affirmation', tagline: 'Recognition, praise, things said out loud' },
-  2: { name: 'Quality Time',         tagline: 'Undivided attention, time together' },
-  3: { name: 'Gifts',                tagline: 'Tokens of attention as proof someone thought of them' },
-  4: { name: 'Acts of Service',      tagline: 'A deed done as a form of care' },
-  5: { name: 'Physical Touch',       tagline: 'Physical closeness and contact' }
+  1: { name: 'Words of affirmation', tagline: 'Recognition, praise, things said out loud' },
+  2: { name: 'Quality time',         tagline: 'Undivided attention, time together' },
+  3: { name: 'Receiving gifts',      tagline: 'Tokens of attention as proof someone thought of them' },
+  4: { name: 'Acts of service',      tagline: 'A deed done as a form of care' },
+  5: { name: 'Physical touch',       tagline: 'Physical closeness and contact' }
 },
 
 groups: {
