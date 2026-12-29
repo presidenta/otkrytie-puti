@@ -36,7 +36,7 @@ ui: {
     ],
     closesAfter: 'It works not only in a couple: with parents, children, friends and at work — just the same.',
 
-    note: 'Twenty-two questions, five answers in each. Mark three of the five and put first the one you would find hardest to live without. Answer fast, on your first impulse — it is more honest that way.',
+    note: 'Twenty-two questions, five answers in each. First pick the one closest to you. Then, if you like, add a second in order of importance, a third at most. Answer fast, on your first impulse: it is more honest that way.',
     badges: ['◆ 22 questions', '◆ Priorities 1 · 2 · 3', '◆ 5 love languages'],
     nameLabel: 'What is your name?',
     namePlaceholder: 'Name',
@@ -50,7 +50,7 @@ ui: {
     counter: 'Question {n} of {m}',
     timerLabel: 'seconds',
     picked: 'Marked {n} of 3',
-    pickMore: 'Mark {n} more',
+    pickMore: 'Pick the closest answer',
     next: 'Next →',
     finish: 'Show the result',
     back: '← Back'
@@ -90,7 +90,7 @@ ui: {
   toast: {
     copied: 'Result copied — you can send it to someone close',
     copyFail: 'Could not copy. Select the text by hand',
-    timeout: 'Trust your first impulse! Mark the three closest answers',
+    timeout: 'Trust your first impulse! Pick the answer closest to you. Does another one speak to you? Add a second, a third at most.',
     full: 'All three priorities are taken. Tap a number to free a place'
   },
 
