@@ -635,7 +635,7 @@ adult: {
     { q: 'What does this person complain about or reproach you for most often?',
       o: [ { t: '“You never say a kind word”', k: 1 },
            { t: '“You never have time”, “You don’t come to see me”', k: 2 },
-           { t: '“You didn’t even remember my holiday”', k: 3 },
+           { t: '“You didn’t even remember my special day”', k: 3 },
            { t: '“It’s all on me, nobody will help”', k: 4 },
            { t: '“You won’t even hug me”', k: 5 } ] },
 
